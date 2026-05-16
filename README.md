@@ -9,6 +9,18 @@ React app for designing and printing meat & fish packaging labels.
 - **Tailwind CSS 3** for styling (utility-first)
 - **react-icons** (Game Icons set) for the protein silhouettes
 
+## Quick install (one line)
+
+Clones the repo, creates `.env.local`, and installs dependencies:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/robertboot/vanrein/main/install.sh | sh
+```
+
+Run it from inside an existing checkout to set that directory up instead.
+Overrides: `VANREIN_DIR` (target dir), `VANREIN_BRANCH`, `VANREIN_REPO`,
+`VANREIN_NO_DEV=1` (skip the "start dev server?" prompt). See `install.sh`.
+
 ## Getting started in Claude Code (or any local environment)
 
 ```bash
